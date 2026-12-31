@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小挑设计台 · Pick Studio</title><link rel="stylesheet" href="/studio.css"><script type="module" src="/app.mjs"></script></head>
+<body><header><div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#006553"/><path d="M8 9h16M8 16h6m-6 7h5m4-4 3 3 5-7" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg><b id="title"></b><span>2.1.1</span></div>
+<div class="tools"><button id="sample"></button><button id="language"></button><button id="downloadReport" disabled></button><button id="save" disabled></button></div></header>
+<div class="sources"><label for="url" id="urlLabel"></label><input type="url" id="url" autocomplete="off" placeholder="https://example.com/"><label class="row dynamic"><input type="checkbox" id="dynamic"><span id="dynamicLabel"></span></label><button class="primary" id="scan"></button><span class="split"></span><button id="pickFiles"></button><button id="pickDir"></button><button id="paste"></button>
+<input hidden id="files" type="file" multiple><input hidden id="dir" type="file" webkitdirectory multiple></div>
+<main>
+<section class="bench">
+<div class="bar"><div id="modes" class="segments"></div><select aria-label="Page" id="entry" hidden></select><div id="widths" class="segments"></div><button id="scale" hidden>1:1</button></div>
+<div id="canvas"></div>
+<div class="bar bottom"><span id="selection"></span><button id="deselect" hidden></button><button id="undo" disabled></button><button id="apply" class="primary" disabled></button></div>
+</section>
+<aside><div id="tabs" class="tabs"></div>
+<div class="pane" id="issues"></div>
+<div class="pane" id="variants" hidden><h2 id="stylesLabel"></h2><div id="styles"></div><p id="variantHelp"></p><div id="history"></div></div>
+<div class="pane" id="ai" hidden><h2 id="aiLabel"></h2><div class="pair"><label><span id="engineLabel"></span><select id="engine"></select></label><label><span id="commandLabel"></span><select id="command"></select></label></div>
+<p id="capability"></p><label><span id="goalLabel"></span><textarea id="goal" rows="4" maxlength="2400"></textarea></label><label class="row"><input id="repair" type="checkbox"><span id="repairLabel"></span></label><div class="row"><button id="runAI" class="primary"></button><button id="stop" hidden></button></div><div id="report"></div></div>
+<div class="pane" id="memory" hidden><h2 id="memoryLabel"></h2><div class="row"><button id="extract"></button><button id="remember"></button><button id="recall"></button></div><label><span>PRODUCT.md</span><textarea rows="5" maxlength="6000" id="product"></textarea></label><label><span>DESIGN.md</span><textarea rows="7" maxlength="8000" id="design"></textarea></label><button class="primary" id="writeContext"></button></div></aside>
+</main>
+<footer><span role="status" id="status"></span><button id="cancelScan" hidden></button><button id="openExports" hidden></button><span id="mode"></span></footer>
+<dialog id="exportDialog"><form method="dialog"><h2 id="exportHeading"></h2><button id="closeExport">×</button></form>
+<p id="reportDescription"></p><label class="row"><input type="checkbox" id="withImages"><span id="imagesLabel"></span></label>
+<button class="primary" id="createReport"></button></dialog>
+<dialog id="editor"><form method="dialog"><h2 id="editLabel"></h2><button id="closeEditor">×</button></form><select id="file"></select><textarea id="code" spellcheck="false" aria-label="Source"></textarea><button class="primary" id="retest"></button></dialog>
+</body></html>

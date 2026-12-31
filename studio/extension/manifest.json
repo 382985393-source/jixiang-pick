@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "小挑 · Pick Studio",
+  "version": "2.1.1",
+  "description": "检查当前页，定位设计问题。Inspect and locate issues on the current page.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "小挑 · Inspect"
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  }
+}
